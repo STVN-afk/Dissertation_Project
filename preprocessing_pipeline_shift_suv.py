@@ -41,7 +41,7 @@ YAW = 0.0
 # Angle Of Attack in Degrees
 ANGLE_OF_ATTACK = 0.0
 # Inflow Velocity (Known as Freestream Velocity) in m/s 
-IF_VELO = 50
+IF_VELO = 38.889
 
 # Freestream pressure used for creating coefficients to make data independent from flow speed, fluid density and scale. 
 FREESTREAM_DYNAMIC_PRESSURE = 1/2 * DENSITY * (IF_VELO ** 2)
